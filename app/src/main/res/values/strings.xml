@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">ShutApp</string>
+    <string name="no_app_selected">Sin app seleccionada</string>
+    <string name="notification_channel_name">Control de red</string>
+    <string name="notification_channel_description">Estado del servicio VPN local para bloquear o permitir Internet por aplicación.</string>
+    <string name="notification_title_format">ShutApp: %1$s</string>
+    <string name="notification_subtext">VPN local activa</string>
+    <string name="internet_blocked_short">Internet bloqueado</string>
+    <string name="internet_allowed_short">Internet permitido</string>
+</resources>
